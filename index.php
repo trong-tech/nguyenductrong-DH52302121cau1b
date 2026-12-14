@@ -115,6 +115,7 @@ if ($result === false) {
                         <th>Tên sách (Title)</th>
                         <th>Tác giả (Author)</th>
                         <th>Giá (Price)</th>
+                        <td>ca4<td>
                     </tr>
                 </thead>
                 <tbody>
@@ -125,6 +126,7 @@ if ($result === false) {
                             <td><?php echo htmlspecialchars((string)$book['author'], ENT_QUOTES, 'UTF-8'); ?></td>
                             <td class="price">
                                 <?php echo number_format((float)$book['price'], 0, ',', '.'); ?> đ
+                                
                             </td>
                         </tr>
                     <?php endforeach; ?>
